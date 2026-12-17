@@ -14,11 +14,11 @@ x install PowerSession-rs
 
 ## Code insight
 
-Total: **2,114** lines of code across **21** files in the top 5 languages.
+Total: **2,109** lines of code across **21** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 2,065 | 94 | 294 | 14 |
+| Rust | 2,060 | 93 | 293 | 14 |
 | Toml | 48 | 0 | 9 | 1 |
 | Json | 1 | 0 | 0 | 1 |
 | Markdown | 0 | 256 | 104 | 3 |
@@ -32,8 +32,8 @@ Total: **2,114** lines of code across **21** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.1.16` (2026-06-11)
-- **Last commit**: 2026-06-11
+- **Latest**: `v0.1.17` (2026-12-17)
+- **Last commit**: 2026-12-17
 - **Assets in release**: 1
 
 ## Popularity
@@ -42,24 +42,24 @@ Total: **2,114** lines of code across **21** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 11 · **Merged PRs**: 89 · **Open PRs**: 2 · **Closed issues**: 21 · **Open issues**: 7 · **Commits**: 186
+- **Releases**: 12 · **Merged PRs**: 100 · **Open PRs**: 0 · **Closed issues**: 22 · **Open issues**: 6 · **Commits**: 197
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-17 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-09-17 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last180d | 2026-06-19 | 0 | 0 | 2 | 0 | 1 | 0 |
-| 360d | 2025-12-21 | 4 | 36 | 2 | 3 | 3 | 40 |
-| last720d | 2024-12-26 | 5 | 44 | 2 | 7 | 3 | 58 |
+| 30d | 2026-11-17 | 1 | 10 | 0 | 0 | 0 | 11 |
+| last60d | 2026-10-18 | 1 | 10 | 0 | 1 | 0 | 11 |
+| 90d | 2026-09-18 | 1 | 10 | 0 | 1 | 0 | 11 |
+| last180d | 2026-06-20 | 1 | 11 | 0 | 1 | 0 | 11 |
+| 360d | 2025-12-22 | 5 | 47 | 0 | 4 | 2 | 51 |
+| last720d | 2024-12-27 | 6 | 55 | 0 | 8 | 2 | 69 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [PowerSession.exe](https://github.com/Watfaq/PowerSession-rs/releases/download/v0.1.16/PowerSession.exe) | 4.9 MiB | `other` |
+| [PowerSession.exe](https://github.com/Watfaq/PowerSession-rs/releases/download/v0.1.17/PowerSession.exe) | 4.9 MiB | `other` |
 
 ## Improve this data
 
@@ -70,4 +70,4 @@ Install metadata for PowerSession-rs lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T13:44:50Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T06:59:23Z._
